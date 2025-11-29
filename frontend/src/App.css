@@ -1,0 +1,116 @@
+/* PAGE BACKGROUND */
+.app-bg {
+  min-height: 100vh;
+  background: url("./public/pic.avif") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+/* CENTERED CARD */
+.card-container {
+  width: 380px;
+}
+
+/* SEARCH BAR */
+.search-bar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 10px;
+  border-radius: 15px;
+  backdrop-filter: blur(15px);
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #0e0000;
+  font-size: 1.1rem;
+}
+
+.search-bar button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+  color: white;
+}
+
+/* MAIN WEATHER CARD */
+.weather-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(16px);
+  border-radius: 25px;
+  padding: 25px 20px;
+  text-align: center;
+  color: #080000;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 25px rgba(145, 97, 255, 0.3);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* CITY NAME */
+.city-name {
+  text-transform: uppercase;
+  font-size: 1rem;
+  opacity: 0.9;
+  margin-bottom: 10px;
+  letter-spacing: 1.5px;
+}
+
+/* WEATHER ICON */
+.weather-icon {
+  width: 125px;
+  height: 125px;
+  filter: drop-shadow(0 0 10px #686666aa);
+}
+
+/* TEMPERATURE */
+.temp {
+  font-size: 3.3rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* CONDITION TEXT */
+.condition {
+  font-size: 1.2rem;
+  margin-top: 5px;
+  text-transform: capitalize;
+}
+
+/* LOWER INFO SECTION */
+.bottom-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.info-box {
+  text-align: center;
+}
+
+.info-box p {
+  margin: 5px 0 0;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
